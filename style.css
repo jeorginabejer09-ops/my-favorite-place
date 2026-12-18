@@ -22,7 +22,7 @@ html {
 
 body {
     font-family: 'DM Sans', sans-serif;
-    background: var(--white);
+    background: var(--light pink);
     color: var(--text);
     line-height: 1.7;
 }
@@ -40,7 +40,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--white);
+    background: var(--saige green);
     position: sticky;
     top: 0;
     z-index: 10;
@@ -92,7 +92,7 @@ nav a:hover {
     display: flex;
     align-items: center;
     position: relative;
-    color: white;
+    color: hot pink;
     background:
     url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=90')
     center/cover no-repeat;
